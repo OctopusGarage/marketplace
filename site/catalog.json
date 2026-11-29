@@ -94,7 +94,7 @@
     {
       "id": "dragon-ball-ink-avatars",
       "name": "Dragon Ball Ink",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "avatar",
       "format": 1,
       "apps": [
@@ -103,11 +103,11 @@
       "rightsStatus": "pending",
       "category": "personal",
       "description": "Ink-wash portraits of heroes, rivals, and villains across Dragon Ball",
-      "file": "packs/dragon-ball-ink-avatars/1.0.0/6174a3e4276ffb389cbff626b8513cee2c8632c9a932e924ac5ee13bcd5ebb46.zip",
-      "bytes": 4474435,
+      "file": "packs/dragon-ball-ink-avatars/1.0.1/6ca82d9c58084aec5010c03bf6d324a4a20febcf8e1a4fd918114fce4257726b.zip",
+      "bytes": 2269705,
       "preview": "previews/dragon-ball-ink-avatars.webp",
-      "previewSha256": "b5675bb8ba50e9ee1f5cf78df9d579d099563e0976e2c30ec881777c3d67ef54",
-      "sha256": "6174a3e4276ffb389cbff626b8513cee2c8632c9a932e924ac5ee13bcd5ebb46"
+      "previewSha256": "266102c86425e25a2b03b69e757ec70daae065e1fdaef844a70ffc0e89bb694f",
+      "sha256": "6ca82d9c58084aec5010c03bf6d324a4a20febcf8e1a4fd918114fce4257726b"
     },
     {
       "id": "cities",
@@ -251,7 +251,7 @@
     {
       "id": "dragon-ball-ink",
       "name": "Dragon Ball Ink",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "theme",
       "format": 1,
       "apps": [
@@ -259,11 +259,11 @@
       ],
       "rightsStatus": "pending",
       "description": "Nine Dragon Ball ink-wash desktop wallpapers with space for the contact list",
-      "file": "packs/dragon-ball-ink/1.0.0/1ab36ceddf5a695a5d852aab24580c994616c2cbb22339789a3cddd577187e84.zip",
-      "bytes": 4227306,
+      "file": "packs/dragon-ball-ink/1.0.1/9ce71f6ce243dfdf42b50feca4b2c5f51ec27346ac04a8dedb49844644012a6e.zip",
+      "bytes": 1811074,
       "preview": "previews/dragon-ball-ink.webp",
-      "previewSha256": "e191c677b0604e2a0827887e15b0b206d473b5d23055d4bb7425371d11a0a48b",
-      "sha256": "1ab36ceddf5a695a5d852aab24580c994616c2cbb22339789a3cddd577187e84"
+      "previewSha256": "5b8e610a10d54d2392148fd7f5d31dbbae82787502e1b391a8f53ec15f19e9a0",
+      "sha256": "9ce71f6ce243dfdf42b50feca4b2c5f51ec27346ac04a8dedb49844644012a6e"
     },
     {
       "id": "google-noto",
