@@ -84,10 +84,14 @@ AVATARS = [
     ("sports", "Sports stars", "personal", "cover", "Athletes from different sports"),
     ("famous", "Famous people", "personal", "cover", "Portraits of notable people"),
     ("cat-acrylic-avatars", "Cat Acrylic", "personal", "cover", "Fifty acrylic cat portraits"),
+    ("dragon-ball-ink-avatars", "Dragon Ball Ink", "personal", "cover", "Ink-wash portraits of heroes, rivals, and villains across Dragon Ball"),
     ("cities", "City paintings", "group", "contain", "Painted city landmarks"),
     ("clubs", "Football clubs", "group", "contain", "Football club emblems"),
     ("nba-teams", "NBA teams", "group", "contain", "Basketball team emblems"),
 ]
+AVATAR_VERSIONS = {
+    "famous": "1.0.1",
+}
 for pack_id, name, category, fit, description in AVATARS:
     source = ASSETS / "avatars" / pack_id
     files = {}
@@ -98,7 +102,7 @@ for pack_id, name, category, fit, description in AVATARS:
         entries.append({"label": label(path), "file": add_image(files, path)})
     if pack_id == "cities":
         files["credits.json"] = (source / "credits.json").read_bytes()
-    publish({"format": 1, "id": pack_id, "version": "1.0.0", "name": name,
+    publish({"format": 1, "id": pack_id, "version": AVATAR_VERSIONS.get(pack_id, "1.0.0"), "name": name,
              "kind": "avatar", "category": category, "fit": fit, "avatars": entries}, files, description)
 
 
@@ -112,12 +116,13 @@ THEMES = [
     ("messi", "Messi", "light", "Bright blue palette with a football wallpaper"),
     ("nature", "Nature", "light", "Forest green palette and fifty landscape wallpapers"),
     ("cat-acrylic", "Cat Acrylic", "light", "Warm paper and blue ink with forty-five cat paintings"),
+    ("dragon-ball-ink", "Dragon Ball Ink", "light", "Nine Dragon Ball ink-wash desktop wallpapers with space for the contact list"),
 ]
 for pack_id, name, base, description in THEMES:
     files = {}
     manifest = {"format": 1, "id": pack_id, "version": "1.0.0", "name": name,
                 "kind": "theme", "base": base, "colors": palette(pack_id)}
-    if pack_id in {"nature", "cat-acrylic"}:
+    if pack_id in {"nature", "cat-acrylic", "dragon-ball-ink"}:
         manifest["wallpapers"] = [
             {"id": path.stem, "title": label(path).replace(" Wallpaper", "").replace("Giant S", "Giant's"),
              "file": add_image(files, path)}

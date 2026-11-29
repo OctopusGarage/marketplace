@@ -58,7 +58,7 @@
     {
       "id": "famous",
       "name": "Famous people",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "avatar",
       "format": 1,
       "apps": [
@@ -67,11 +67,11 @@
       "rightsStatus": "pending",
       "category": "personal",
       "description": "Portraits of notable people",
-      "file": "packs/famous/1.0.0/0f3dabab98290f7a2a94a715bbe05c444f73920e684677d7099848db6afa0455.zip",
-      "bytes": 316353,
+      "file": "packs/famous/1.0.1/dcc388581fc8446db6f062fd5b52be198632e5b81bebef2cfd9a7964b0881aa8.zip",
+      "bytes": 331153,
       "preview": "previews/famous.jpg",
       "previewSha256": "ceb81a40e0ccc13ee2b2f20eda4fcc1f35e8c672d734405da00eb0f82ed35f99",
-      "sha256": "0f3dabab98290f7a2a94a715bbe05c444f73920e684677d7099848db6afa0455"
+      "sha256": "dcc388581fc8446db6f062fd5b52be198632e5b81bebef2cfd9a7964b0881aa8"
     },
     {
       "id": "cat-acrylic-avatars",
@@ -90,6 +90,24 @@
       "preview": "previews/cat-acrylic-avatars.webp",
       "previewSha256": "d77b1e59d4983e30abdf2a4fb13510c03d836e739cdcffc15e5b176bde390239",
       "sha256": "ca3a3b6c1586205bd91bae326f1f69ce2814d491d082634665aa235a7c8934a3"
+    },
+    {
+      "id": "dragon-ball-ink-avatars",
+      "name": "Dragon Ball Ink",
+      "version": "1.0.0",
+      "kind": "avatar",
+      "format": 1,
+      "apps": [
+        "mesh-talk"
+      ],
+      "rightsStatus": "pending",
+      "category": "personal",
+      "description": "Ink-wash portraits of heroes, rivals, and villains across Dragon Ball",
+      "file": "packs/dragon-ball-ink-avatars/1.0.0/6174a3e4276ffb389cbff626b8513cee2c8632c9a932e924ac5ee13bcd5ebb46.zip",
+      "bytes": 4474435,
+      "preview": "previews/dragon-ball-ink-avatars.webp",
+      "previewSha256": "b5675bb8ba50e9ee1f5cf78df9d579d099563e0976e2c30ec881777c3d67ef54",
+      "sha256": "6174a3e4276ffb389cbff626b8513cee2c8632c9a932e924ac5ee13bcd5ebb46"
     },
     {
       "id": "cities",
@@ -229,6 +247,23 @@
       "preview": "previews/cat-acrylic.webp",
       "previewSha256": "9a631475f4a0a748f67282ec03907d41e3b2ea72322b886cc109a117381550c0",
       "sha256": "bca23f634025025b483778a1cb7f1e9be92aeccde862bfc72aa5a88ec205faf9"
+    },
+    {
+      "id": "dragon-ball-ink",
+      "name": "Dragon Ball Ink",
+      "version": "1.0.0",
+      "kind": "theme",
+      "format": 1,
+      "apps": [
+        "mesh-talk"
+      ],
+      "rightsStatus": "pending",
+      "description": "Nine Dragon Ball ink-wash desktop wallpapers with space for the contact list",
+      "file": "packs/dragon-ball-ink/1.0.0/1ab36ceddf5a695a5d852aab24580c994616c2cbb22339789a3cddd577187e84.zip",
+      "bytes": 4227306,
+      "preview": "previews/dragon-ball-ink.webp",
+      "previewSha256": "e191c677b0604e2a0827887e15b0b206d473b5d23055d4bb7425371d11a0a48b",
+      "sha256": "1ab36ceddf5a695a5d852aab24580c994616c2cbb22339789a3cddd577187e84"
     },
     {
       "id": "google-noto",
