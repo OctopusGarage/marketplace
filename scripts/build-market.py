@@ -91,6 +91,7 @@ AVATARS = [
 ]
 AVATAR_VERSIONS = {
     "famous": "1.0.1",
+    "dragon-ball-ink-avatars": "1.0.1",
 }
 for pack_id, name, category, fit, description in AVATARS:
     source = ASSETS / "avatars" / pack_id
@@ -118,9 +119,10 @@ THEMES = [
     ("cat-acrylic", "Cat Acrylic", "light", "Warm paper and blue ink with forty-five cat paintings"),
     ("dragon-ball-ink", "Dragon Ball Ink", "light", "Nine Dragon Ball ink-wash desktop wallpapers with space for the contact list"),
 ]
+THEME_VERSIONS = {"dragon-ball-ink": "1.0.1"}
 for pack_id, name, base, description in THEMES:
     files = {}
-    manifest = {"format": 1, "id": pack_id, "version": "1.0.0", "name": name,
+    manifest = {"format": 1, "id": pack_id, "version": THEME_VERSIONS.get(pack_id, "1.0.0"), "name": name,
                 "kind": "theme", "base": base, "colors": palette(pack_id)}
     if pack_id in {"nature", "cat-acrylic", "dragon-ball-ink"}:
         manifest["wallpapers"] = [
