@@ -106,6 +106,11 @@ entry resets that surface to the app default. If none of the surface fields
 are supplied, the entry is a legacy design and its `file` serves as its
 desktop icon.
 
+Each design can also set optional `brandText` for the Mesh Talk sidebar heading.
+Use plain, single-line text up to 32 Unicode code points after trimming. An
+omitted or blank value uses the default heading. Clients that predate this
+field continue to use their default heading.
+
 Draw tray artwork on a transparent canvas with a strong silhouette and
 transparent interior cutouts. The macOS template mode uses its alpha shape.
 Use a contrasting outline on the Windows/Linux color version and inspect it

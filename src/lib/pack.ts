@@ -36,6 +36,7 @@ export interface AppIconVariant {
   desktop?: string;
   tray?: string;
   brand?: string;
+  brandText?: string;
   window?: string;
 }
 
@@ -90,6 +91,14 @@ function object(value: unknown): Record<string, unknown> {
     throw new Error("Invalid pack manifest");
   }
   return value as Record<string, unknown>;
+}
+
+function parseBrandText(value: unknown): string | undefined {
+  if (value === undefined) return undefined;
+  if (typeof value !== "string" || /[\p{Cc}\p{Zl}\p{Zp}]/u.test(value) || [...value.trim()].length > 32) {
+    throw new Error("Invalid app icon brand text");
+  }
+  return value.trim() || undefined;
 }
 
 function named(value: unknown, field: string, max = 80): string {
@@ -362,6 +371,7 @@ export function parsePack(bytes: Uint8Array, allowAppIcons = false): Customizati
         desktop: entry.desktop !== undefined ? iconImage(entry.desktop) : hasSurfaces ? undefined : url,
         tray: entry.tray === undefined ? undefined : iconImage(entry.tray),
         brand: entry.brand === undefined ? undefined : iconImage(entry.brand),
+        brandText: parseBrandText(entry.brandText),
         window: entry.window === undefined ? undefined : iconImage(entry.window),
       };
     });
