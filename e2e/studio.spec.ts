@@ -20,9 +20,10 @@ test("decodes every published catalog pack in the browser", async ({
   const catalog = JSON.parse(readFileSync("site/catalog.json", "utf8")) as {
     packs: { id: string; name: string; file: string }[];
     appIconPacks: { id: string; name: string; file: string }[];
+    appIconThemePacks: { id: string; name: string; file: string }[];
   };
   await page.goto("/studio/");
-  for (const pack of [...catalog.packs, ...catalog.appIconPacks]) {
+  for (const pack of [...catalog.packs, ...catalog.appIconPacks, ...catalog.appIconThemePacks]) {
     const decoded = parsePack(readFileSync(resolve("site", pack.file)), true);
     const imageCount =
       decoded.kind === "avatar"

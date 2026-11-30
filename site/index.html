@@ -475,11 +475,11 @@
           checksumDetails.append(checksumSummary, checksum);
           content.append(kind, title, description, details, download, checksumDetails);
           card.append(preview, content);
-          if (item.id === "cities" || item.id === "football-app-icons") {
+          if (item.id === "cities" || ["football-app-icons", "football-icon-themes"].includes(item.id)) {
             const credits = document.createElement("a");
             credits.href = item.id === "cities"
               ? "https://github.com/OctopusGarage/marketplace/blob/main/assets/avatars/cities/credits.json"
-              : "https://github.com/OctopusGarage/marketplace/blob/main/assets/app-icons/football-app-icons/credits.json";
+              : `https://github.com/OctopusGarage/marketplace/blob/main/assets/app-icons/${item.id}/credits.json`;
             credits.textContent = "Image credits";
             credits.className = "credits";
             content.append(credits);
@@ -514,7 +514,7 @@
           const catalog = await response.json();
           if (catalog.schemaVersion !== 1 || !Array.isArray(catalog.packs))
             throw new Error("Unsupported catalog");
-          items = [...catalog.packs, ...(catalog.appIconPacks ?? [])];
+          items = [...catalog.packs, ...(catalog.appIconPacks ?? []), ...(catalog.appIconThemePacks ?? [])];
           for (const image of document.querySelectorAll("[data-preview-id]")) {
             const item = items.find((pack) => pack.id === image.dataset.previewId);
             if (item) image.src = `${item.preview}?v=${item.previewSha256.slice(0, 12)}`;

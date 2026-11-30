@@ -12,7 +12,7 @@ export async function verifyPackImages(pack: CustomizationPack | AppIconPack): P
       : pack.kind === "sticker"
         ? pack.stickers.map((item) => item.url)
         : pack.kind === "app-icon"
-          ? pack.icons.map((item) => item.url)
+          ? pack.icons.flatMap(({ url, desktop, tray, brand, window }) => [url, desktop, tray, brand, window].filter((item): item is string => Boolean(item)))
           : [
             pack.wallpaper,
             pack.crest,

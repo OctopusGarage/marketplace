@@ -18,6 +18,7 @@ RIGHTS = json.loads((ASSETS / "rights-status.json").read_text())
 PREVIEW_COVERS = json.loads((ASSETS / "preview-covers.json").read_text())
 CATALOG = []
 APP_ICON_PACKS = []
+APP_ICON_THEME_PACKS = []
 
 
 def label(path):
@@ -67,7 +68,13 @@ def publish(manifest, files, description):
     preview = OUT / "previews" / f"{manifest['id']}{Path(preview_source).suffix}"
     preview.parent.mkdir(parents=True, exist_ok=True)
     preview.write_bytes(files[preview_source])
-    entries = APP_ICON_PACKS if manifest["kind"] == "app-icon" else CATALOG
+    entries = CATALOG
+    if manifest["kind"] == "app-icon":
+        has_surfaces = any(
+            any(field in icon for field in ("desktop", "tray", "brand", "window"))
+            for icon in manifest["icons"]
+        )
+        entries = APP_ICON_THEME_PACKS if has_surfaces else APP_ICON_PACKS
     entries.append({
         "id": manifest["id"], "name": manifest["name"], "version": manifest["version"],
         "kind": manifest["kind"],
@@ -184,8 +191,15 @@ for source in sorted((ASSETS / "app-icons").iterdir()):
     manifest = json.loads((source / "manifest.json").read_text())
     files = {"credits.json": (source / "credits.json").read_bytes()}
     for item in manifest["icons"]:
-        files[item["file"]] = (source / item["file"]).read_bytes()
-    publish(manifest, files, "Six original football motifs for the Mesh Talk Dock icon or Windows desktop shortcut")
+        for field in ("file", "desktop", "tray", "brand", "window"):
+            if field in item:
+                files[item[field]] = (source / item[field]).read_bytes()
+    description = (
+        "Football icons for the Dock, desktop shortcut, tray, window and in-app logo"
+        if any("tray" in icon for icon in manifest["icons"])
+        else "Six original football motifs for the Mesh Talk Dock icon or Windows desktop shortcut"
+    )
+    publish(manifest, files, description)
 
-(OUT / "catalog.json").write_text(json.dumps({"schemaVersion": 1, "packs": CATALOG, "appIconPacks": APP_ICON_PACKS}, ensure_ascii=False, indent=2) + "\n")
+(OUT / "catalog.json").write_text(json.dumps({"schemaVersion": 1, "packs": CATALOG, "appIconPacks": APP_ICON_PACKS, "appIconThemePacks": APP_ICON_THEME_PACKS}, ensure_ascii=False, indent=2) + "\n")
 print(f"Built {len(CATALOG)} packs in {OUT}")

@@ -15,3 +15,8 @@ using the same fields, ZIP paths and integrity rules without an avatar
 `category`. IDs are unique across both arrays. Older clients continue to read
 `packs`. Keep app icon entries in `appIconPacks` so those clients can still load
 the existing catalog.
+
+An optional `appIconThemePacks` array advertises app-icon archives with
+per-surface artwork. Publish these separately because older icon-pack readers
+validate all ZIP images against the original single-image manifest entries.
+New clients may show both lists. IDs remain unique across the entire catalog.
