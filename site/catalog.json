@@ -322,7 +322,7 @@
     {
       "id": "reference-head-icon-themes",
       "name": "Reference Head Icon Themes",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "kind": "app-icon",
       "format": 1,
       "apps": [
@@ -330,11 +330,11 @@
       ],
       "rightsStatus": "pending",
       "description": "Six illustrated heads with matching menu bar and system tray icons",
-      "file": "packs/reference-head-icon-themes/1.0.2/b0a7ac74576d39abe38324392c4629edfe6bea70edeeff70328d8dcd234a4185.zip",
-      "bytes": 1040333,
+      "file": "packs/reference-head-icon-themes/1.0.3/7b795eb2406019fde89cfa25b2c81e4f8d6d3391519d6aa48930044aa1fb713f.zip",
+      "bytes": 366970,
       "preview": "previews/reference-head-icon-themes.png",
-      "previewSha256": "1333a46c9ef1b27aa4de7bf8fceb99574ed26349acfa10cb5bee4b142c30c36f",
-      "sha256": "b0a7ac74576d39abe38324392c4629edfe6bea70edeeff70328d8dcd234a4185"
+      "previewSha256": "af46976d2056116f049dd5ce7bdace98267fb7928216a11e865808cedd11d80c",
+      "sha256": "7b795eb2406019fde89cfa25b2c81e4f8d6d3391519d6aa48930044aa1fb713f"
     }
   ]
 }
