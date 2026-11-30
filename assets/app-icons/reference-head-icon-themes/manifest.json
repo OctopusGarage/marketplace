@@ -1,7 +1,7 @@
 {
   "format": 1,
   "id": "reference-head-icon-themes",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "kind": "app-icon",
   "name": "Reference Head Icon Themes",
   "icons": [
@@ -12,7 +12,8 @@
       "desktop": "images/iron-man.png",
       "window": "images/iron-man.png",
       "brand": "images/iron-man.png",
-      "tray": "images/iron-man-tray.png"
+      "tray": "images/iron-man-tray.png",
+      "brandText": "Iron Man Talk"
     },
     {
       "id": "spider-man",
@@ -21,7 +22,8 @@
       "desktop": "images/spider-man.png",
       "window": "images/spider-man.png",
       "brand": "images/spider-man.png",
-      "tray": "images/spider-man-tray.png"
+      "tray": "images/spider-man-tray.png",
+      "brandText": "Spider-Man Talk"
     },
     {
       "id": "master-roshi",
@@ -30,7 +32,8 @@
       "desktop": "images/master-roshi.png",
       "window": "images/master-roshi.png",
       "brand": "images/master-roshi.png",
-      "tray": "images/master-roshi-tray.png"
+      "tray": "images/master-roshi-tray.png",
+      "brandText": "Master Roshi Talk"
     },
     {
       "id": "pikachu",
@@ -39,7 +42,8 @@
       "desktop": "images/pikachu.png",
       "window": "images/pikachu.png",
       "brand": "images/pikachu.png",
-      "tray": "images/pikachu-tray.png"
+      "tray": "images/pikachu-tray.png",
+      "brandText": "Pikachu Talk"
     },
     {
       "id": "frieza",
@@ -48,7 +52,8 @@
       "desktop": "images/frieza.png",
       "window": "images/frieza.png",
       "brand": "images/frieza.png",
-      "tray": "images/frieza-tray.png"
+      "tray": "images/frieza-tray.png",
+      "brandText": "Frieza Talk"
     },
     {
       "id": "mr-bean",
@@ -57,7 +62,8 @@
       "desktop": "images/mr-bean.png",
       "window": "images/mr-bean.png",
       "brand": "images/mr-bean.png",
-      "tray": "images/mr-bean-tray.png"
+      "tray": "images/mr-bean-tray.png",
+      "brandText": "Mr. Bean Talk"
     }
   ]
 }
