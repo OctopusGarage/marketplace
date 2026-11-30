@@ -1,21 +1,23 @@
 import { expect, test } from "@playwright/test";
 import { readFileSync } from "node:fs";
 
-const { packs, appIconPacks } = JSON.parse(readFileSync("site/catalog.json", "utf8")) as {
+const { packs, appIconPacks, appIconThemePacks } = JSON.parse(readFileSync("site/catalog.json", "utf8")) as {
   packs: { kind: string }[];
   appIconPacks: { name: string; file: string }[];
+  appIconThemePacks: { name: string; file: string }[];
 };
+const iconPacks = [...appIconPacks, ...appIconThemePacks];
 const themeCount = packs.filter((pack) => pack.kind === "theme").length;
 
 test("marketplace filters packs and clears an empty search", async ({ page }) => {
   await page.goto("/");
-  await expect(page.locator("#packs article")).toHaveCount(packs.length + appIconPacks.length);
+  await expect(page.locator("#packs article")).toHaveCount(packs.length + iconPacks.length);
   await page.getByRole("button", { name: "Themes" }).click();
   await expect(page.locator("#packs article")).toHaveCount(themeCount);
   await page.getByRole("searchbox", { name: "Search libraries" }).fill("no-such-pack");
   await expect(page.getByRole("status")).toContainText("No libraries found");
   await page.getByRole("button", { name: "Clear filters" }).click();
-  await expect(page.locator("#packs article")).toHaveCount(packs.length + appIconPacks.length);
+  await expect(page.locator("#packs article")).toHaveCount(packs.length + iconPacks.length);
   await expect(page.getByRole("searchbox", { name: "Search libraries" })).toHaveValue("");
 });
 
@@ -49,8 +51,8 @@ test("marketplace and studio expose the same browser icon", async ({ page, reque
 test("app icon filter exposes the football library and its versioned ZIP", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("button", { name: "App icons", exact: true }).click();
-  await expect(page.locator("#packs article")).toHaveCount(appIconPacks.length);
-  for (const pack of appIconPacks) {
+  await expect(page.locator("#packs article")).toHaveCount(iconPacks.length);
+  for (const pack of iconPacks) {
     const card = page.locator("#packs article").filter({ has: page.getByRole("heading", { name: pack.name }) });
     await expect(card.locator("a.download")).toHaveAttribute("href", pack.file);
   }

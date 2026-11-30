@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "id": "football-icon-themes",
+  "version": "1.0.0",
+  "kind": "app-icon",
+  "name": "Football Icon Themes",
+  "icons": [
+    {
+      "id": "floodlights",
+      "label": "Floodlights",
+      "file": "images/floodlights.png",
+      "tray": "images/floodlights-tray.png",
+      "brand": "images/floodlights.png",
+      "window": "images/floodlights.png",
+      "desktop": "images/floodlights.png"
+    },
+    {
+      "id": "supporters-scarf",
+      "label": "Supporters’ Scarf",
+      "file": "images/supporters-scarf.png",
+      "tray": "images/supporters-scarf-tray.png",
+      "brand": "images/supporters-scarf.png",
+      "window": "images/supporters-scarf.png",
+      "desktop": "images/supporters-scarf.png"
+    },
+    {
+      "id": "the-pitch",
+      "label": "The Pitch",
+      "file": "images/the-pitch.png",
+      "tray": "images/the-pitch-tray.png",
+      "brand": "images/the-pitch.png",
+      "window": "images/the-pitch.png",
+      "desktop": "images/the-pitch.png"
+    },
+    {
+      "id": "goal-net",
+      "label": "Goal Net",
+      "file": "images/goal-net.png",
+      "tray": "images/goal-net-tray.png",
+      "brand": "images/goal-net.png",
+      "window": "images/goal-net.png",
+      "desktop": "images/goal-net.png"
+    },
+    {
+      "id": "referee-whistle",
+      "label": "Referee Whistle",
+      "file": "images/referee-whistle.png",
+      "tray": "images/referee-whistle-tray.png",
+      "brand": "images/referee-whistle.png",
+      "window": "images/referee-whistle.png",
+      "desktop": "images/referee-whistle.png"
+    },
+    {
+      "id": "match-ball",
+      "label": "Match Ball",
+      "file": "images/match-ball.png",
+      "tray": "images/match-ball-tray.png",
+      "brand": "images/match-ball.png",
+      "window": "images/match-ball.png",
+      "desktop": "images/match-ball.png"
+    }
+  ]
+}

@@ -94,3 +94,19 @@ limits still apply.
 
 Mesh Talk can select an icon for its macOS Dock or Windows desktop shortcut.
 Users can extract the ZIP and import a PNG from the Appearance settings.
+
+### App icon themes
+
+A themed design uses the same pack kind and retains `file` as its cover and
+preview image. Add optional `desktop` (macOS Dock or Windows desktop shortcut),
+`tray` (macOS menu bar or system tray), `brand` (Mesh Talk logo) and `window`
+(live Windows/Linux window) PNG paths. Each follows the same 512 × 512 and
+512 KiB limit. Paths may reuse the preview image. A missing field in a themed
+entry resets that surface to the app default. If none of the surface fields
+are supplied, the entry is a legacy design and its `file` serves as its
+desktop icon.
+
+Draw tray artwork on a transparent canvas with a strong silhouette and
+transparent interior cutouts. The macOS template mode uses its alpha shape.
+Use a contrasting outline on the Windows/Linux color version and inspect it
+at small display sizes.

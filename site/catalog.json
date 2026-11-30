@@ -318,5 +318,24 @@
       "previewSha256": "022bcec6454249725918d64d97b1ccf3a178be7cb2405ca82bc136ca7ec9cdbe",
       "sha256": "d01e5a5cc4092f56d7285fec43333bec8cf83332dbb968b91c698ed1296de242"
     }
+  ],
+  "appIconThemePacks": [
+    {
+      "id": "football-icon-themes",
+      "name": "Football Icon Themes",
+      "version": "1.0.0",
+      "kind": "app-icon",
+      "format": 1,
+      "apps": [
+        "mesh-talk"
+      ],
+      "rightsStatus": "documented",
+      "description": "Football icons for the Dock, desktop shortcut, tray, window and in-app logo",
+      "file": "packs/football-icon-themes/1.0.0/7b410d06f05c61818e92b5b4074d5e4aea3b9ee8c281cbe0c373ae108eece307.zip",
+      "bytes": 91146,
+      "preview": "previews/football-icon-themes.png",
+      "previewSha256": "022bcec6454249725918d64d97b1ccf3a178be7cb2405ca82bc136ca7ec9cdbe",
+      "sha256": "7b410d06f05c61818e92b5b4074d5e4aea3b9ee8c281cbe0c373ae108eece307"
+    }
   ]
 }
