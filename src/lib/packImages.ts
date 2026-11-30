@@ -2,15 +2,18 @@ import {
   MAX_IMAGE_PIXELS,
   MAX_IMAGE_SIDE,
   type CustomizationPack,
+  type AppIconPack,
 } from "./pack";
 
-export async function verifyPackImages(pack: CustomizationPack): Promise<void> {
+export async function verifyPackImages(pack: CustomizationPack | AppIconPack): Promise<void> {
   const urls =
     pack.kind === "avatar"
       ? pack.avatars.map((item) => item.url)
       : pack.kind === "sticker"
         ? pack.stickers.map((item) => item.url)
-        : [
+        : pack.kind === "app-icon"
+          ? pack.icons.map((item) => item.url)
+          : [
             pack.wallpaper,
             pack.crest,
             ...(pack.wallpapers ?? []).map((item) => item.url),
