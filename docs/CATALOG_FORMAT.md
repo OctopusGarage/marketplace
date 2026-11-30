@@ -7,3 +7,11 @@
 `preview` is a relative image path under `previews/`, with its own `previewSha256`. `rightsStatus` is `pending` or `documented`. It reports whether source and permission records have been reviewed; it is not a license and does not assert content safety. Consumers can choose whether to show or filter pending packs. Unknown fields may be ignored within schema version 1; unknown schema versions must be rejected.
 
 A publisher must never change bytes at an existing versioned artifact URL. Publish changed bytes under a new semantic version, update the catalog, and retain old URLs for clients that pinned them. Build output is checked for stale or orphan ZIPs.
+
+## App icon libraries
+
+An optional top-level `appIconPacks` array lists `kind: "app-icon"` entries
+using the same fields, ZIP paths and integrity rules without an avatar
+`category`. IDs are unique across both arrays. Older clients continue to read
+`packs`. Keep app icon entries in `appIconPacks` so those clients can still load
+the existing catalog.

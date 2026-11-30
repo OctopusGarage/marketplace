@@ -81,3 +81,16 @@ A sticker pack has 1–100 stickers. Each sticker ID is unique within its pack, 
 ## Validation
 
 Build with `npm run pack:build -- <source-folder> <output.zip>` and check with `npm run pack:check -- <output.zip>`. Pack Studio performs the same format checks plus image decode and pixel limits in the browser. A passing check cannot prove that artwork is licensed, safe from all decoder vulnerabilities, or appropriate. Only raster images and optional `credits.json` are accepted; no SVG, HTML, JavaScript, CSS, or executable code.
+
+## App icon library
+
+An app icon library uses `kind: "app-icon"` and an `icons` array of 1–24
+`{ "id": "match-ball", "label": "Match Ball", "file": "images/match-ball.png" }`
+entries. IDs are unique within a pack and use 1–40 lowercase letters, digits,
+underscores or hyphens, starting with a letter or digit. Each image is a
+512 × 512 PNG of up to 512 KiB. Use transparent padding and inspect the icon
+against light and dark backgrounds at 16, 32 and 48 pixels. The ordinary ZIP
+limits still apply.
+
+Mesh Talk can select an icon for its macOS Dock or Windows desktop shortcut.
+Users can extract the ZIP and import a PNG from the Appearance settings.

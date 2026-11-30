@@ -19,16 +19,19 @@ test("decodes every published catalog pack in the browser", async ({
   test.setTimeout(120_000);
   const catalog = JSON.parse(readFileSync("site/catalog.json", "utf8")) as {
     packs: { id: string; name: string; file: string }[];
+    appIconPacks: { id: string; name: string; file: string }[];
   };
   await page.goto("/studio/");
-  for (const pack of catalog.packs) {
-    const decoded = parsePack(readFileSync(resolve("site", pack.file)));
+  for (const pack of [...catalog.packs, ...catalog.appIconPacks]) {
+    const decoded = parsePack(readFileSync(resolve("site", pack.file)), true);
     const imageCount =
       decoded.kind === "avatar"
         ? decoded.avatars.length
         : decoded.kind === "sticker"
           ? decoded.stickers.length
-          : Number(!!decoded.wallpaper) +
+          : decoded.kind === "app-icon"
+            ? decoded.icons.length
+            : Number(!!decoded.wallpaper) +
             Number(!!decoded.crest) +
             (decoded.wallpapers?.length ?? 0);
     await page.locator("#zip-input").setInputFiles(resolve("site", pack.file));
@@ -203,7 +206,7 @@ test("keeps the latest result when an earlier image check finishes later", async
   await expect(page.locator("#result-title")).toHaveText("Fast");
 });
 
-test("downloads the creator toolkit with three examples and CLI sources", async ({
+test("downloads the creator toolkit with all four examples and CLI sources", async ({
   page,
 }) => {
   await page.goto("/studio/");
@@ -214,14 +217,14 @@ test("downloads the creator toolkit with three examples and CLI sources", async 
   const path = await download.path();
   if (!path) throw new Error("Toolkit download path missing");
   const entries = unzipSync(readFileSync(path));
-  for (const kind of ["avatar", "theme", "sticker"]) {
+  for (const kind of ["avatar", "theme", "sticker", "app-icon"]) {
     expect(entries[`examples/${kind}/manifest.json`]).toBeDefined();
     expect(entries[`examples/${kind}/images/sample.png`]).toBeDefined();
     const example = zipSync({
       "manifest.json": entries[`examples/${kind}/manifest.json`],
       "images/sample.png": entries[`examples/${kind}/images/sample.png`],
     });
-    expect(parsePack(example).kind).toBe(kind);
+    expect(parsePack(example, true).kind).toBe(kind);
   }
   expect(entries["scripts/pack.mjs"]).toBeDefined();
   expect(entries["src/lib/pack.ts"]).toBeDefined();

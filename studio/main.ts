@@ -4,6 +4,7 @@ import {
   parsePack,
   referencedPackImages,
   type CustomizationPack,
+  type AppIconPack,
 } from "../src/lib/pack";
 import { verifyPackImages } from "../src/lib/packImages";
 import cliSource from "../scripts/pack.mjs?raw";
@@ -51,9 +52,10 @@ function fact(label: string, value: string): void {
   resultFacts.append(group);
 }
 
-function packImages(pack: CustomizationPack): { url: string; label: string }[] {
+function packImages(pack: CustomizationPack | AppIconPack): { url: string; label: string }[] {
   if (pack.kind === "avatar")
     return pack.avatars.map(({ url, label }) => ({ url, label }));
+  if (pack.kind === "app-icon") return pack.icons;
   if (pack.kind === "sticker")
     return pack.stickers.map(({ url, label }) => ({ url, label }));
   return [
@@ -85,7 +87,7 @@ async function sha256(bytes: Uint8Array): Promise<string> {
 }
 
 async function showVerified(
-  pack: CustomizationPack,
+  pack: CustomizationPack | AppIconPack,
   bytes: Uint8Array,
   built: boolean,
   operation: number,
@@ -122,8 +124,8 @@ async function checkBytes(
   operation: number,
   built = false,
   ignoredFiles = 0,
-): Promise<CustomizationPack> {
-  const pack = parsePack(bytes);
+): Promise<CustomizationPack | AppIconPack> {
+  const pack = parsePack(bytes, true);
   await verifyPackImages(pack);
   await showVerified(pack, bytes, built, operation, ignoredFiles);
   return pack;
@@ -206,12 +208,13 @@ async function buildFolder(selected: FileList): Promise<void> {
   }
 }
 
-async function samplePng(): Promise<Uint8Array> {
+async function samplePng(size = 160): Promise<Uint8Array> {
   const canvas = document.createElement("canvas");
-  canvas.width = 160;
-  canvas.height = 160;
+  canvas.width = size;
+  canvas.height = size;
   const context = canvas.getContext("2d");
   if (!context) throw new Error("Canvas is unavailable");
+  context.scale(size / 160, size / 160);
   context.fillStyle = "#102832";
   context.fillRect(0, 0, 160, 160);
   context.fillStyle = "#2fe6ce";
@@ -237,7 +240,16 @@ async function samplePng(): Promise<Uint8Array> {
 
 async function downloadKit(): Promise<void> {
   const image = await samplePng();
+  const iconImage = await samplePng(512);
   const manifests = {
+    "app-icon": {
+      format: 1,
+      id: "example.app-icons",
+      version: "1.0.0",
+      name: "My App Icons",
+      kind: "app-icon",
+      icons: [{ id: "sample", label: "Sample", file: "images/sample.png" }],
+    },
     avatar: {
       format: 1,
       id: "example.avatars",
@@ -306,7 +318,7 @@ async function downloadKit(): Promise<void> {
     kit[`examples/${kind}/manifest.json`] = strToU8(
       JSON.stringify(manifest, null, 2) + "\n",
     );
-    kit[`examples/${kind}/images/sample.png`] = image;
+    kit[`examples/${kind}/images/sample.png`] = kind === "app-icon" ? iconImage : image;
   }
   download(zipSync(kit, { level: 6 }), "marketplace-pack-toolkit.zip");
 }

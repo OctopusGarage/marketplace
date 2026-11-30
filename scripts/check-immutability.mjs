@@ -22,8 +22,8 @@ try {
 if (git("ls-tree", "-r", "--name-only", base, "--", "site/catalog.json")) {
   const previous = JSON.parse(git("show", `${base}:site/catalog.json`));
   assert.equal(previous.schemaVersion, 1);
-  const byVersion = new Map(current.packs.map((entry) => [`${entry.id}@${entry.version}`, entry]));
-  for (const old of previous.packs) {
+  const byVersion = new Map([...current.packs, ...(current.appIconPacks ?? [])].map((entry) => [`${entry.id}@${entry.version}`, entry]));
+  for (const old of [...previous.packs, ...(previous.appIconPacks ?? [])]) {
     const next = byVersion.get(`${old.id}@${old.version}`);
     if (next) {
       assert.equal(next.file, old.file, `Published ZIP changed without a version bump: ${old.id}`);

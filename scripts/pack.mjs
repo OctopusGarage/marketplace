@@ -46,7 +46,7 @@ async function build(folder, output) {
     files[path] = new Uint8Array(await readFile(file));
   }
   const bytes = zipSync(files, { level: 6 });
-  const pack = parsePack(bytes);
+  const pack = parsePack(bytes, true);
   const destination = resolve(output ?? `${pack.id}.zip`);
   await mkdir(dirname(destination), { recursive: true });
   await writeFile(destination, bytes);
@@ -59,7 +59,9 @@ function report(pack, bytes, file) {
       ? pack.avatars.length
       : pack.kind === "sticker"
         ? pack.stickers.length
-        : (pack.wallpapers?.length ?? Number(!!pack.wallpaper));
+        : pack.kind === "app-icon"
+          ? pack.icons.length
+          : (pack.wallpapers?.length ?? Number(!!pack.wallpaper));
   console.log(`${pack.name} (${pack.kind}, v${pack.version}, ${count} images)`);
   console.log(`ZIP: ${file} (${bytes.length} bytes)`);
   console.log(`SHA-256: ${createHash("sha256").update(bytes).digest("hex")}`);
@@ -71,7 +73,7 @@ function report(pack, bytes, file) {
 
 async function check(file) {
   const bytes = new Uint8Array(await readFile(file));
-  report(parsePack(bytes), bytes, resolve(file));
+  report(parsePack(bytes, true), bytes, resolve(file));
 }
 
 const [command, input, output] = process.argv.slice(2);

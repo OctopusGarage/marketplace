@@ -17,6 +17,7 @@ PALETTES = json.loads((ASSETS / "theme-colors.json").read_text())
 RIGHTS = json.loads((ASSETS / "rights-status.json").read_text())
 PREVIEW_COVERS = json.loads((ASSETS / "preview-covers.json").read_text())
 CATALOG = []
+APP_ICON_PACKS = []
 
 
 def label(path):
@@ -66,7 +67,8 @@ def publish(manifest, files, description):
     preview = OUT / "previews" / f"{manifest['id']}{Path(preview_source).suffix}"
     preview.parent.mkdir(parents=True, exist_ok=True)
     preview.write_bytes(files[preview_source])
-    CATALOG.append({
+    entries = APP_ICON_PACKS if manifest["kind"] == "app-icon" else CATALOG
+    entries.append({
         "id": manifest["id"], "name": manifest["name"], "version": manifest["version"],
         "kind": manifest["kind"],
         "format": 1, "apps": ["mesh-talk"], "rightsStatus": RIGHTS[manifest["id"]],
@@ -178,5 +180,12 @@ publish({"format": 1, "id": "cats", "version": "1.0.0",
          "name": "Cat Stickers", "kind": "sticker", "stickers": cat_sticker_entries},
         cat_sticker_files, "Forty-five expressive cat stickers")
 
-(OUT / "catalog.json").write_text(json.dumps({"schemaVersion": 1, "packs": CATALOG}, ensure_ascii=False, indent=2) + "\n")
+for source in sorted((ASSETS / "app-icons").iterdir()):
+    manifest = json.loads((source / "manifest.json").read_text())
+    files = {"credits.json": (source / "credits.json").read_bytes()}
+    for item in manifest["icons"]:
+        files[item["file"]] = (source / item["file"]).read_bytes()
+    publish(manifest, files, "Six original football motifs for the Mesh Talk Dock icon or Windows desktop shortcut")
+
+(OUT / "catalog.json").write_text(json.dumps({"schemaVersion": 1, "packs": CATALOG, "appIconPacks": APP_ICON_PACKS}, ensure_ascii=False, indent=2) + "\n")
 print(f"Built {len(CATALOG)} packs in {OUT}")

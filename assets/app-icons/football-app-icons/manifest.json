@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "football-app-icons",
+  "version": "1.0.0",
+  "kind": "app-icon",
+  "name": "Football App Icons",
+  "icons": [
+    {
+      "id": "floodlights",
+      "label": "Floodlights",
+      "file": "images/floodlights.png"
+    },
+    {
+      "id": "supporters-scarf",
+      "label": "Supporters’ Scarf",
+      "file": "images/supporters-scarf.png"
+    },
+    {
+      "id": "the-pitch",
+      "label": "The Pitch",
+      "file": "images/the-pitch.png"
+    },
+    {
+      "id": "goal-net",
+      "label": "Goal Net",
+      "file": "images/goal-net.png"
+    },
+    {
+      "id": "referee-whistle",
+      "label": "Referee Whistle",
+      "file": "images/referee-whistle.png"
+    },
+    {
+      "id": "match-ball",
+      "label": "Match Ball",
+      "file": "images/match-ball.png"
+    }
+  ]
+}
