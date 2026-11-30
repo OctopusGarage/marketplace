@@ -300,25 +300,7 @@
       "sha256": "6ba0f66d1767b59bf8a969d0a341916d62177d1b9f8f4dbe828e3059b6ce8d3d"
     }
   ],
-  "appIconPacks": [
-    {
-      "id": "football-app-icons",
-      "name": "Football App Icons",
-      "version": "1.0.0",
-      "kind": "app-icon",
-      "format": 1,
-      "apps": [
-        "mesh-talk"
-      ],
-      "rightsStatus": "documented",
-      "description": "Six original football motifs for the Mesh Talk Dock icon or Windows desktop shortcut",
-      "file": "packs/football-app-icons/1.0.0/d01e5a5cc4092f56d7285fec43333bec8cf83332dbb968b91c698ed1296de242.zip",
-      "bytes": 76811,
-      "preview": "previews/football-app-icons.png",
-      "previewSha256": "022bcec6454249725918d64d97b1ccf3a178be7cb2405ca82bc136ca7ec9cdbe",
-      "sha256": "d01e5a5cc4092f56d7285fec43333bec8cf83332dbb968b91c698ed1296de242"
-    }
-  ],
+  "appIconPacks": [],
   "appIconThemePacks": [
     {
       "id": "football-icon-themes",

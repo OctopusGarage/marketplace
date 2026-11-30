@@ -189,6 +189,9 @@ publish({"format": 1, "id": "cats", "version": "1.0.0",
 
 for source in sorted((ASSETS / "app-icons").iterdir()):
     manifest = json.loads((source / "manifest.json").read_text())
+    if manifest["id"] == "football-app-icons":
+        # Retain the published ZIP and artwork record for the retired pack.
+        continue
     files = {"credits.json": (source / "credits.json").read_bytes()}
     for item in manifest["icons"]:
         for field in ("file", "desktop", "tray", "brand", "window"):

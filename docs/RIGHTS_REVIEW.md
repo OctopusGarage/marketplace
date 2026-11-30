@@ -6,7 +6,8 @@ For each pack, record the creator or source of each image, the applicable licens
 
 ## Football App Icons
 
-The `football-app-icons` pack contains six generated football illustrations.
+The retired `football-app-icons` pack contains six generated football illustrations.
+Its historical ZIP remains available at its original URL.
 Its generation used generic football motifs and colors, without club emblems
 as source images. The production PNGs and generation and processing record are
 in [the pack source](../assets/app-icons/football-app-icons/credits.json).
