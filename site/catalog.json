@@ -322,7 +322,7 @@
     {
       "id": "reference-head-icon-themes",
       "name": "Reference Head Icon Themes",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "kind": "app-icon",
       "format": 1,
       "apps": [
@@ -330,11 +330,11 @@
       ],
       "rightsStatus": "pending",
       "description": "Six illustrated heads for the Dock, desktop shortcut, window and in-app logo",
-      "file": "packs/reference-head-icon-themes/1.0.1/00aac036c8e370b99a3d2b66cbdd9ef8f96e41b785a37bcc99395be1ce68bbe9.zip",
-      "bytes": 888830,
+      "file": "packs/reference-head-icon-themes/1.0.2/6c6716a30d08a601df1a45dea92a3224ccb6e8b1da0290f261e72da7417b8c36.zip",
+      "bytes": 961086,
       "preview": "previews/reference-head-icon-themes.png",
-      "previewSha256": "446f9b0a656b06735a61be0cb0218e06d09f508a3c0edf9ccc0eff1960dfa910",
-      "sha256": "00aac036c8e370b99a3d2b66cbdd9ef8f96e41b785a37bcc99395be1ce68bbe9"
+      "previewSha256": "1333a46c9ef1b27aa4de7bf8fceb99574ed26349acfa10cb5bee4b142c30c36f",
+      "sha256": "6c6716a30d08a601df1a45dea92a3224ccb6e8b1da0290f261e72da7417b8c36"
     }
   ]
 }

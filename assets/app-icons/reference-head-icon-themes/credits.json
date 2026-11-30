@@ -10,7 +10,7 @@
     },
     {
       "id": "master-roshi",
-      "source": "Original artwork supplied by the pack submitter."
+      "source": "Transparent ImageGen edit of the submitter’s original Master Roshi reference. The submitter selected the resulting illustration for this pack."
     },
     {
       "id": "pikachu",
@@ -25,6 +25,6 @@
       "source": "Original artwork supplied by the pack submitter."
     }
   ],
-  "transformations": "Cropped to the head silhouette and exported on a transparent 512 × 512 canvas.",
+  "transformations": "Portraits are cropped to the head silhouette and exported on a transparent 512 × 512 canvas. The replacement Master Roshi image was resized from its existing transparent canvas.",
   "distribution": "The pack submitter confirmed authorization to redistribute all six images. This records the submitter’s confirmation; supporting documentation has not been attached."
 }
