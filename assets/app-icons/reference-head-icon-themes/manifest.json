@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "id": "reference-head-icon-themes",
+  "version": "1.0.1",
+  "kind": "app-icon",
+  "name": "Reference Head Icon Themes",
+  "icons": [
+    {
+      "id": "iron-man",
+      "label": "钢铁侠",
+      "file": "images/iron-man.png",
+      "desktop": "images/iron-man.png",
+      "window": "images/iron-man.png",
+      "brand": "images/iron-man.png"
+    },
+    {
+      "id": "spider-man",
+      "label": "蜘蛛侠",
+      "file": "images/spider-man.png",
+      "desktop": "images/spider-man.png",
+      "window": "images/spider-man.png",
+      "brand": "images/spider-man.png"
+    },
+    {
+      "id": "master-roshi",
+      "label": "龟仙人",
+      "file": "images/master-roshi.png",
+      "desktop": "images/master-roshi.png",
+      "window": "images/master-roshi.png",
+      "brand": "images/master-roshi.png"
+    },
+    {
+      "id": "pikachu",
+      "label": "皮卡丘",
+      "file": "images/pikachu.png",
+      "desktop": "images/pikachu.png",
+      "window": "images/pikachu.png",
+      "brand": "images/pikachu.png"
+    },
+    {
+      "id": "frieza",
+      "label": "弗利萨",
+      "file": "images/frieza.png",
+      "desktop": "images/frieza.png",
+      "window": "images/frieza.png",
+      "brand": "images/frieza.png"
+    },
+    {
+      "id": "mr-bean",
+      "label": "憨豆先生",
+      "file": "images/mr-bean.png",
+      "desktop": "images/mr-bean.png",
+      "window": "images/mr-bean.png",
+      "brand": "images/mr-bean.png"
+    }
+  ]
+}

@@ -197,11 +197,14 @@ for source in sorted((ASSETS / "app-icons").iterdir()):
         for field in ("file", "desktop", "tray", "brand", "window"):
             if field in item:
                 files[item[field]] = (source / item[field]).read_bytes()
-    description = (
-        "Football icons for the Dock, desktop shortcut, tray, window and in-app logo"
-        if any("tray" in icon for icon in manifest["icons"])
-        else "Six original football motifs for the Mesh Talk Dock icon or Windows desktop shortcut"
-    )
+    if manifest["id"] == "reference-head-icon-themes":
+        description = "Six illustrated heads for the Dock, desktop shortcut, window and in-app logo"
+    else:
+        description = (
+            "Football icons for the Dock, desktop shortcut, tray, window and in-app logo"
+            if any("tray" in icon for icon in manifest["icons"])
+            else "Six original football motifs for the Mesh Talk Dock icon or Windows desktop shortcut"
+        )
     publish(manifest, files, description)
 
 (OUT / "catalog.json").write_text(json.dumps({"schemaVersion": 1, "packs": CATALOG, "appIconPacks": APP_ICON_PACKS, "appIconThemePacks": APP_ICON_THEME_PACKS}, ensure_ascii=False, indent=2) + "\n")
