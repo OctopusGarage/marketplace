@@ -8,9 +8,11 @@ const root = resolve(import.meta.dirname, "..");
 const covers = JSON.parse(readFileSync(resolve(root, "assets/preview-covers.json"), "utf8"));
 const catalog = JSON.parse(readFileSync(resolve(root, "site/catalog.json"), "utf8"));
 
+const entries = [...catalog.packs, ...(catalog.appIconPacks ?? []), ...(catalog.appIconThemePacks ?? [])];
+
 for (const [packId, source] of Object.entries(covers)) {
   test(`${packId} preview matches requested cover artwork`, () => {
-    const entry = catalog.packs.find((pack) => pack.id === packId);
+    const entry = entries.find((pack) => pack.id === packId);
     assert.ok(entry, `Pack missing from catalog: ${packId}`);
     const sourcePath = extname(source) === ".svg"
       ? resolve(root, "assets/rendered", `${createHash("sha256").update(source).digest("hex").slice(0, 16)}.png`)

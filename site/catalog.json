@@ -322,19 +322,19 @@
     {
       "id": "reference-head-icon-themes",
       "name": "Reference Head Icon Themes",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "kind": "app-icon",
       "format": 1,
       "apps": [
         "mesh-talk"
       ],
       "rightsStatus": "pending",
-      "description": "Six illustrated heads for the Dock, desktop shortcut, window and in-app logo",
-      "file": "packs/reference-head-icon-themes/1.0.1/00aac036c8e370b99a3d2b66cbdd9ef8f96e41b785a37bcc99395be1ce68bbe9.zip",
-      "bytes": 888830,
+      "description": "Six illustrated heads with matching menu bar and system tray icons",
+      "file": "packs/reference-head-icon-themes/1.0.2/b0a7ac74576d39abe38324392c4629edfe6bea70edeeff70328d8dcd234a4185.zip",
+      "bytes": 1040333,
       "preview": "previews/reference-head-icon-themes.png",
-      "previewSha256": "446f9b0a656b06735a61be0cb0218e06d09f508a3c0edf9ccc0eff1960dfa910",
-      "sha256": "00aac036c8e370b99a3d2b66cbdd9ef8f96e41b785a37bcc99395be1ce68bbe9"
+      "previewSha256": "1333a46c9ef1b27aa4de7bf8fceb99574ed26349acfa10cb5bee4b142c30c36f",
+      "sha256": "b0a7ac74576d39abe38324392c4629edfe6bea70edeeff70328d8dcd234a4185"
     }
   ]
 }
