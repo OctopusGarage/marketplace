@@ -331,11 +331,11 @@
       ],
       "rightsStatus": "documented",
       "description": "Football icons for the Dock, desktop shortcut, tray, window and in-app logo",
-      "file": "packs/football-icon-themes/1.0.0/7b410d06f05c61818e92b5b4074d5e4aea3b9ee8c281cbe0c373ae108eece307.zip",
-      "bytes": 91146,
+      "file": "packs/football-icon-themes/1.0.0/c8e0dc043e43ddf1c02d299bc9f75f242618615a368470cd9a91c4104f7982e4.zip",
+      "bytes": 87011,
       "preview": "previews/football-icon-themes.png",
       "previewSha256": "022bcec6454249725918d64d97b1ccf3a178be7cb2405ca82bc136ca7ec9cdbe",
-      "sha256": "7b410d06f05c61818e92b5b4074d5e4aea3b9ee8c281cbe0c373ae108eece307"
+      "sha256": "c8e0dc043e43ddf1c02d299bc9f75f242618615a368470cd9a91c4104f7982e4"
     }
   ]
 }
