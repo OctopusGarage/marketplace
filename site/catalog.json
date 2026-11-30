@@ -329,12 +329,12 @@
         "mesh-talk"
       ],
       "rightsStatus": "pending",
-      "description": "Six illustrated heads for the Dock, desktop shortcut, window and in-app logo",
-      "file": "packs/reference-head-icon-themes/1.0.2/6c6716a30d08a601df1a45dea92a3224ccb6e8b1da0290f261e72da7417b8c36.zip",
-      "bytes": 961086,
+      "description": "Six illustrated heads with matching menu bar and system tray icons",
+      "file": "packs/reference-head-icon-themes/1.0.2/b0a7ac74576d39abe38324392c4629edfe6bea70edeeff70328d8dcd234a4185.zip",
+      "bytes": 1040333,
       "preview": "previews/reference-head-icon-themes.png",
       "previewSha256": "1333a46c9ef1b27aa4de7bf8fceb99574ed26349acfa10cb5bee4b142c30c36f",
-      "sha256": "6c6716a30d08a601df1a45dea92a3224ccb6e8b1da0290f261e72da7417b8c36"
+      "sha256": "b0a7ac74576d39abe38324392c4629edfe6bea70edeeff70328d8dcd234a4185"
     }
   ]
 }
