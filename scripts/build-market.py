@@ -198,7 +198,7 @@ for source in sorted((ASSETS / "app-icons").iterdir()):
             if field in item:
                 files[item[field]] = (source / item[field]).read_bytes()
     if manifest["id"] == "reference-head-icon-themes":
-        description = "Seven illustrated heads with matching menu bar and system tray icons"
+        description = "Eleven illustrated heads with matching menu bar and system tray icons"
     else:
         description = (
             "Football icons for the Dock, desktop shortcut, tray, window and in-app logo"
