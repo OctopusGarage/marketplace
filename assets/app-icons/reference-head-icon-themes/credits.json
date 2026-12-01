@@ -23,9 +23,14 @@
     {
       "id": "mr-bean",
       "source": "Original artwork supplied by the pack submitter."
+    },
+    {
+      "id": "tom",
+      "source": "Tom and Jerry poster artwork supplied by the pack submitter.",
+      "distribution": "The submitter confirmed authorization to redistribute this artwork."
     }
   ],
   "transformations": "Portraits are cropped to the head silhouette and exported on a transparent 512 × 512 canvas. The replacement Master Roshi image was resized from its existing transparent canvas.",
-  "distribution": "The pack submitter confirmed authorization to redistribute all six images. This records the submitter’s confirmation; supporting documentation has not been attached.",
-  "trayArtwork": "Six original vector silhouettes created for this pack and rasterized to transparent PNG for menu bar and system tray use."
+  "distribution": "The submitter confirmed authorization to redistribute all seven images. Supporting documentation has not been attached.",
+  "trayArtwork": "Original simplified silhouettes created for this pack and rasterized to transparent PNG for menu bar and system tray use."
 }
