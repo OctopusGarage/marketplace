@@ -1,7 +1,7 @@
 {
   "format": 1,
   "id": "reference-head-icon-themes",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "kind": "app-icon",
   "name": "Reference Head Icon Themes",
   "icons": [
@@ -64,6 +64,16 @@
       "brand": "images/mr-bean.png",
       "tray": "images/mr-bean-tray.png",
       "brandText": "Mr. Bean Talk"
+    },
+    {
+      "id": "tom",
+      "label": "汤姆猫",
+      "file": "images/tom.png",
+      "desktop": "images/tom.png",
+      "window": "images/tom.png",
+      "brand": "images/tom.png",
+      "tray": "images/tom-tray.png",
+      "brandText": "Tom Talk"
     }
   ]
 }

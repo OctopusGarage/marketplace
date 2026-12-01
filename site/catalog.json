@@ -322,19 +322,19 @@
     {
       "id": "reference-head-icon-themes",
       "name": "Reference Head Icon Themes",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "kind": "app-icon",
       "format": 1,
       "apps": [
         "mesh-talk"
       ],
       "rightsStatus": "pending",
-      "description": "Six illustrated heads with matching menu bar and system tray icons",
-      "file": "packs/reference-head-icon-themes/1.0.4/d3666998ca72e513858dc578f85936dba1d85bde1aa4e199a74c1202f77e53ac.zip",
-      "bytes": 367012,
+      "description": "Seven illustrated heads with matching menu bar and system tray icons",
+      "file": "packs/reference-head-icon-themes/1.0.5/0fd058fc6c2d96cee117e736b49200b3112660ff98ba54db9569226144a1a862.zip",
+      "bytes": 434469,
       "preview": "previews/reference-head-icon-themes.png",
       "previewSha256": "af46976d2056116f049dd5ce7bdace98267fb7928216a11e865808cedd11d80c",
-      "sha256": "d3666998ca72e513858dc578f85936dba1d85bde1aa4e199a74c1202f77e53ac"
+      "sha256": "0fd058fc6c2d96cee117e736b49200b3112660ff98ba54db9569226144a1a862"
     }
   ]
 }
