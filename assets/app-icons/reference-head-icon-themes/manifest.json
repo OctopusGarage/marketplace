@@ -1,7 +1,7 @@
 {
   "format": 1,
   "id": "reference-head-icon-themes",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "kind": "app-icon",
   "name": "Reference Head Icon Themes",
   "icons": [
@@ -74,6 +74,46 @@
       "brand": "images/tom.png",
       "tray": "images/tom-tray.png",
       "brandText": "Tom Talk"
+    },
+    {
+      "id": "night-king",
+      "label": "夜王",
+      "file": "images/night-king.png",
+      "desktop": "images/night-king.png",
+      "window": "images/night-king.png",
+      "brand": "images/night-king.png",
+      "tray": "images/night-king-tray.png",
+      "brandText": "Night King Talk"
+    },
+    {
+      "id": "nezuko",
+      "label": "祢豆子",
+      "file": "images/nezuko.png",
+      "desktop": "images/nezuko.png",
+      "window": "images/nezuko.png",
+      "brand": "images/nezuko.png",
+      "tray": "images/nezuko-tray.png",
+      "brandText": "Nezuko Talk"
+    },
+    {
+      "id": "shin-chan",
+      "label": "蜡笔小新",
+      "file": "images/shin-chan.png",
+      "desktop": "images/shin-chan.png",
+      "window": "images/shin-chan.png",
+      "brand": "images/shin-chan.png",
+      "tray": "images/shin-chan-tray.png",
+      "brandText": "Shin-chan Talk"
+    },
+    {
+      "id": "snoopy",
+      "label": "史努比",
+      "file": "images/snoopy.png",
+      "desktop": "images/snoopy.png",
+      "window": "images/snoopy.png",
+      "brand": "images/snoopy.png",
+      "tray": "images/snoopy-tray.png",
+      "brandText": "Snoopy Talk"
     }
   ]
 }

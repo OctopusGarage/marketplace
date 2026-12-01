@@ -28,6 +28,26 @@
       "id": "tom",
       "source": "Tom and Jerry poster artwork supplied by the pack submitter.",
       "distribution": "The submitter confirmed authorization to redistribute this artwork."
+    },
+    {
+      "id": "night-king",
+      "source": "Reference illustration supplied by the pack submitter.",
+      "distribution": "Redistribution permission for this addition has not yet been recorded."
+    },
+    {
+      "id": "nezuko",
+      "source": "ImageGen redraw based on the reference illustration supplied by the pack submitter.",
+      "distribution": "Redistribution permission for this addition has not yet been recorded."
+    },
+    {
+      "id": "shin-chan",
+      "source": "Reference illustration supplied by the pack submitter.",
+      "distribution": "Redistribution permission for this addition has not yet been recorded."
+    },
+    {
+      "id": "snoopy",
+      "source": "Reference illustration supplied by the pack submitter.",
+      "distribution": "Redistribution permission for this addition has not yet been recorded."
     }
   ],
   "transformations": "Portraits are cropped to the head silhouette and exported on a transparent 512 × 512 canvas. The replacement Master Roshi image was resized from its existing transparent canvas.",
