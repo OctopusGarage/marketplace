@@ -60,6 +60,11 @@ function walk(dir) {
       if (entry) {
         assert.equal(bytes.length, entry.bytes, `size mismatch: ${entry.id}`);
         for (const field of ["id", "name", "kind", "version"]) assert.equal(pack[field], entry[field]);
+        if (iconThemes.includes(entry)) {
+          for (const variant of pack.icons) {
+            assert.ok(variant.imageWait, `missing image waiting artwork: ${pack.id}/${variant.id}`);
+          }
+        }
         if (pack.kind === "avatar") assert.equal(pack.category, entry.category);
       }
       found.add(file);
