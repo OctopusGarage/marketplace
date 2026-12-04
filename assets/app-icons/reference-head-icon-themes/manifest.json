@@ -1,7 +1,7 @@
 {
   "format": 1,
   "id": "reference-head-icon-themes",
-  "version": "1.0.6",
+  "version": "1.0.9",
   "kind": "app-icon",
   "name": "Reference Head Icon Themes",
   "icons": [
@@ -13,7 +13,12 @@
       "window": "images/iron-man.png",
       "brand": "images/iron-man.png",
       "tray": "images/iron-man-tray.png",
-      "brandText": "Iron Man Talk"
+      "brandText": "Iron Man Talk",
+      "imageWait": {
+        "path": "M12 3 21 8 17 19 7 19 3 8Z M8 9H16L12 16Z",
+        "color": "#D32D27",
+        "duration": 1600
+      }
     },
     {
       "id": "spider-man",
@@ -23,7 +28,12 @@
       "window": "images/spider-man.png",
       "brand": "images/spider-man.png",
       "tray": "images/spider-man-tray.png",
-      "brandText": "Spider-Man Talk"
+      "brandText": "Spider-Man Talk",
+      "imageWait": {
+        "path": "M12 2V22 M2 12H22 M5 5L19 19 M19 5L5 19 M7 7Q12 10 17 7Q14 12 17 17Q12 14 7 17Q10 12 7 7Z",
+        "color": "#E53B39",
+        "duration": 1750
+      }
     },
     {
       "id": "master-roshi",
@@ -33,7 +43,12 @@
       "window": "images/master-roshi.png",
       "brand": "images/master-roshi.png",
       "tray": "images/master-roshi-tray.png",
-      "brandText": "Master Roshi Talk"
+      "brandText": "Master Roshi Talk",
+      "imageWait": {
+        "path": "M2 10H22 M3 10C3 18 10 18 10 11Q12 9 14 11C14 18 21 18 21 10",
+        "color": "#E96432",
+        "duration": 1800
+      }
     },
     {
       "id": "pikachu",
@@ -43,7 +58,12 @@
       "window": "images/pikachu.png",
       "brand": "images/pikachu.png",
       "tray": "images/pikachu-tray.png",
-      "brandText": "Pikachu Talk"
+      "brandText": "Pikachu Talk",
+      "imageWait": {
+        "path": "M14 2 4 14H11L9 22 21 9H13Z",
+        "color": "#FFDF00",
+        "duration": 1150
+      }
     },
     {
       "id": "frieza",
@@ -53,7 +73,12 @@
       "window": "images/frieza.png",
       "brand": "images/frieza.png",
       "tray": "images/frieza-tray.png",
-      "brandText": "Frieza Talk"
+      "brandText": "Frieza Talk",
+      "imageWait": {
+        "path": "M5 18Q2 11 9 8Q6 13 11 13Q16 13 15 3Q25 12 16 19Q10 23 5 18Z",
+        "color": "#8652B3",
+        "duration": 1500
+      }
     },
     {
       "id": "mr-bean",
@@ -63,7 +88,12 @@
       "window": "images/mr-bean.png",
       "brand": "images/mr-bean.png",
       "tray": "images/mr-bean-tray.png",
-      "brandText": "Mr. Bean Talk"
+      "brandText": "Mr. Bean Talk",
+      "imageWait": {
+        "path": "M10 3H14L13 7H11Z M11 7 8 18 12 22 16 18 13 7",
+        "color": "#75503A",
+        "duration": 1900
+      }
     },
     {
       "id": "tom",
@@ -73,7 +103,12 @@
       "window": "images/tom.png",
       "brand": "images/tom.png",
       "tray": "images/tom-tray.png",
-      "brandText": "Tom Talk"
+      "brandText": "Tom Talk",
+      "imageWait": {
+        "path": "M4 17V5L10 10Q12 9 14 10L20 5V17 M2 14 8 16 M16 16 22 14 M10 17Q12 21 14 17",
+        "color": "#607B98",
+        "duration": 1650
+      }
     },
     {
       "id": "night-king",
@@ -83,7 +118,12 @@
       "window": "images/night-king.png",
       "brand": "images/night-king.png",
       "tray": "images/night-king-tray.png",
-      "brandText": "Night King Talk"
+      "brandText": "Night King Talk",
+      "imageWait": {
+        "path": "M12 2V22 M3 7 21 17 M3 17 21 7 M9 4 12 7 15 4 M9 20 12 17 15 20",
+        "color": "#63CEF5",
+        "duration": 1800
+      }
     },
     {
       "id": "nezuko",
@@ -93,7 +133,12 @@
       "window": "images/nezuko.png",
       "brand": "images/nezuko.png",
       "tray": "images/nezuko-tray.png",
-      "brandText": "Nezuko Talk"
+      "brandText": "Nezuko Talk",
+      "imageWait": {
+        "path": "M4 14 18 5Q20 4 21 7L7 19Q5 20 4 17Z M9 11 12 15 M15 7 18 11",
+        "color": "#F487AE",
+        "duration": 1650
+      }
     },
     {
       "id": "shin-chan",
@@ -103,7 +148,12 @@
       "window": "images/shin-chan.png",
       "brand": "images/shin-chan.png",
       "tray": "images/shin-chan-tray.png",
-      "brandText": "Shin-chan Talk"
+      "brandText": "Shin-chan Talk",
+      "imageWait": {
+        "path": "M19 16C21 14 21 8 17 6C15 5 13 6 12 8C10 5 6 5 4 8C2 11 4 14 5 16 M12 8Q13 10 12 12 M22 17L23 15 M2 18L1 16",
+        "color": "#ED383D",
+        "duration": 1400
+      }
     },
     {
       "id": "snoopy",
@@ -113,7 +163,12 @@
       "window": "images/snoopy.png",
       "brand": "images/snoopy.png",
       "tray": "images/snoopy-tray.png",
-      "brandText": "Snoopy Talk"
+      "brandText": "Snoopy Talk",
+      "imageWait": {
+        "path": "M4 17Q4 12 8 12Q8 4 14 5Q20 5 18 12Q23 13 21 16Q18 19 12 17 M8 10Q3 8 4 15",
+        "color": "#292623",
+        "duration": 1950
+      }
     }
   ]
 }
