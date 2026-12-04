@@ -475,11 +475,9 @@
           checksumDetails.append(checksumSummary, checksum);
           content.append(kind, title, description, details, download, checksumDetails);
           card.append(preview, content);
-          if (item.id === "cities" || item.id === "football-icon-themes") {
+          if (item.id === "cities") {
             const credits = document.createElement("a");
-            credits.href = item.id === "cities"
-              ? "https://github.com/OctopusGarage/marketplace/blob/main/assets/avatars/cities/credits.json"
-              : `https://github.com/OctopusGarage/marketplace/blob/main/assets/app-icons/${item.id}/credits.json`;
+            credits.href = "https://github.com/OctopusGarage/marketplace/blob/main/assets/avatars/cities/credits.json";
             credits.textContent = "Image credits";
             credits.className = "credits";
             content.append(credits);
