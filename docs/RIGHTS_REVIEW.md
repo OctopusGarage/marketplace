@@ -15,3 +15,11 @@ in [the pack source](../assets/app-icons/football-app-icons/credits.json).
 The retired `football-icon-themes` library reuses the original Football App Icons
 illustrations and adds matching original small-size football pictograms.
 See [its artwork record](../assets/app-icons/football-icon-themes/credits.json).
+
+## Brave Traitors
+
+The pack contains 14 generated portraits of identifiable football players.
+The [artwork record](../assets/avatars/brave-traitors/credits.json) records the
+generation and match references. The pack bundles the illustrations and
+credits. Reuse permissions and player or club endorsements are unrecorded.
+The catalog status is `pending`.

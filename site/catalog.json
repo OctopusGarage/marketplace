@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "packs": [
     {
+      "id": "brave-traitors",
+      "name": "Brave Traitors",
+      "version": "1.0.0",
+      "kind": "avatar",
+      "format": 1,
+      "apps": [
+        "mesh-talk"
+      ],
+      "rightsStatus": "pending",
+      "category": "personal",
+      "description": "Fourteen footballers who chose their own path, in retro cel-animation portraits with old and new club colors",
+      "file": "packs/brave-traitors/1.0.0/d181eeaf5c467b16e037104c18797d448362835b18340c9f492d536fbd252459.zip",
+      "bytes": 473236,
+      "preview": "previews/brave-traitors.webp",
+      "previewSha256": "83a6557ade2d16ade00da2e8217272bd90594398c6c5e970a02f14a038321400",
+      "sha256": "d181eeaf5c467b16e037104c18797d448362835b18340c9f492d536fbd252459"
+    },
+    {
       "id": "players",
       "name": "Football stars",
       "version": "1.0.0",

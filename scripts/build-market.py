@@ -88,6 +88,7 @@ def publish(manifest, files, description):
 
 
 AVATARS = [
+    ("brave-traitors", "Brave Traitors", "personal", "cover", "Fourteen footballers who chose their own path, in retro cel-animation portraits with old and new club colors"),
     ("players", "Football stars", "personal", "cover", "Football player portraits"),
     ("nba-players", "NBA stars", "personal", "cover", "Basketball player portraits"),
     ("sports", "Sports stars", "personal", "cover", "Athletes from different sports"),
@@ -110,8 +111,9 @@ for pack_id, name, category, fit, description in AVATARS:
         if path.suffix.lower() not in {".png", ".jpg", ".jpeg", ".webp", ".svg"}:
             continue
         entries.append({"label": label(path), "file": add_image(files, path)})
-    if pack_id == "cities":
-        files["credits.json"] = (source / "credits.json").read_bytes()
+    credits = source / "credits.json"
+    if credits.is_file():
+        files["credits.json"] = credits.read_bytes()
     publish({"format": 1, "id": pack_id, "version": AVATAR_VERSIONS.get(pack_id, "1.0.0"), "name": name,
              "kind": "avatar", "category": category, "fit": fit, "avatars": entries}, files, description)
 

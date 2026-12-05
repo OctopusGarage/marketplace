@@ -1,0 +1,23 @@
+{
+  "creator": "OpenAI ImageGen, directed by Kingson Wu",
+  "styleReference": "https://x.com/4kpapers/status/2128464333281669205",
+  "production": "Generated cel-animation portraits using player and match photos as visual references. Cropped to square and exported as 512 × 512 WebP. Reference photos are excluded from the pack.",
+  "rightsStatus": "pending",
+  "rightsNotes": "No reuse permission or endorsement from the players, clubs, or reference photographers is recorded.",
+  "matchReferences": {
+    "Robin van Persie": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2020/02/1280/854/3a458b98-rvp_aston_villa.jpg?tl=1&ve=1",
+    "Samir Nasri": "https://www.mancity.com/meta/media/o1zfwvwz/nasri-v-west-ham.jpg?width=976",
+    "Ashley Cole": "https://editorial.uefa.com/resources/024b-0e9a62cb36c8-82436dfc239e-1000/ashley_cole_uefa_champions_league_trophy.jpeg",
+    "Emmanuel Adebayor": "https://assets.goal.com/images/v3/blt0d9a1b0bdc562aff/2fa04d25dc592374d84b5f9ce4f7545c266c5988.jpg",
+    "Cesc Fàbregas": "https://assets.goal.com/images/v3/blt9b7e46ac281c3a94/Cesc_Porto.jpg",
+    "Gaël Clichy": "https://mediacdn.mancity.com/-/media/galleries/first-team/first-team-players/defenders/gael-clichy/clichy-celebrates-pl-title-win-2012.ashx",
+    "Michael Owen": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/legendary-players/michael-owen/galleries/gallery_michael-owen/1330484963537.jpg",
+    "Carlos Tévez": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2012/04/15/20/Pg-7s-tevez-getty.jpg?width=1200",
+    "Raheem Sterling": "https://www.mancity.com/meta/media/xacpprty/sterling-v-saints.jpg?width=2928",
+    "Trent Alexander-Arnold": "https://assets.goal.com/images/v3/getty-2220798962/crop/MM5DIOBQGA5DENZQGA5G433XMU5DAORSHAZQ%3D%3D%3D%3D/GettyImages-2220798962.jpg?auto=webp&format=pjpg&quality=60&width=3840",
+    "Bacary Sagna": "https://mediacdn.mancity.com/-/media/images/home/news/team-news/2014-15-season/home-games/stoke-30-august/bacary-sagna.ashx?width=1620",
+    "Alexandre Song": "https://cdn.tienphong.vn/images/a7a4eb175a75567c9a7ae09768d709484e832747cbba70c2f0939a3e97792c866b161a2247f70645613a92fadc905b61db4627f13e4151aee5e8107ac80b5a11/alex_song_KPDF.jpg",
+    "Mario Götze": "https://ogimg.infoglobo.com.br/in/10865866-5cd-d45/FT1086A/760/20131123172006032AFP.JPG",
+    "Robert Lewandowski": "https://img.bundesliga.com/tachyon/sites/2/2018/12/GettyImages-489570000.jpg?crop=0px%2C74px%2C2608px%2C1468px&fit=1140"
+  }
+}
