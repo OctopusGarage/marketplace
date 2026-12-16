@@ -67,6 +67,28 @@ test("opens the ZIP picker from the keyboard", async ({ page }) => {
   expect((await choose).isMultiple()).toBe(false);
 });
 
+test("rejects an avatar that cannot fit at display size and recovers on retry", async ({ page }) => {
+  const catalog = JSON.parse(readFileSync("site/catalog.json", "utf8"));
+  const entry = catalog.packs.find((item: { kind: string }) => item.kind === "avatar");
+  const file = resolve("site", entry.file);
+  await page.goto("/studio/");
+  await page.evaluate(() => {
+    const encode = HTMLCanvasElement.prototype.toDataURL;
+    let remaining = 4;
+    HTMLCanvasElement.prototype.toDataURL = function (mime, quality) {
+      if (mime === "image/jpeg" && remaining-- > 0) {
+        return "data:image/jpeg;base64," + "A".repeat(48 * 1024);
+      }
+      return encode.call(this, mime, quality);
+    };
+  });
+  await page.locator("#zip-input").setInputFiles(file);
+  await expect(page.locator("#result-badge")).toHaveText("Failed");
+  await expect(page.locator("#result-message")).toContainText("48 KiB");
+  await page.locator("#zip-input").setInputFiles(file);
+  await expect(page.locator("#result-badge")).toHaveText("Passed");
+});
+
 test("rejects a ZIP with an image that cannot be decoded", async ({ page }) => {
   const bytes = zipSync({
     "manifest.json": strToU8(

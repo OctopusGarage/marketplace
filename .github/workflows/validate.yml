@@ -28,6 +28,8 @@ jobs:
         env:
           MARKETPLACE_BASE_REF: ${{ github.event_name == 'push' && github.event.before || 'origin/main' }}
       - run: npx playwright install --with-deps chromium
+      - if: github.event_name == 'pull_request'
+        run: npx playwright install --with-deps webkit && npm run check:avatars
       - run: npm run test:studio
       - run: npm run eval:pack-tools
       - run: python3 scripts/build-market.py

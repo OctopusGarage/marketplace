@@ -35,7 +35,7 @@ An avatar library:
 }
 ```
 
-Set `category` to `group` for channel avatars. Set `fit` to `contain` for logos or artwork that should remain fully visible.
+Before publishing, verify [avatar delivery in both browser engines](PUBLISHING.md#check-avatar-delivery-before-release). Set `category` to `group` for channel avatars. Set `fit` to `contain` for logos or artwork that should remain fully visible.
 
 A theme:
 
